@@ -49,7 +49,6 @@
 * Nimbus Note: http://nimb.ws/Nmb3PO
 * Alternion: http://www.alternion.com/users/boxguardatudosf/
 * Feedspot: https://www.feedspot.com/folder/1021037
-* Inoreader: 
 * Toodledo: https://www.toodledo.com/public/td5c094e1e5f991/0/0/list.html
 * Quip: https://quip.com/IH3SA7GzNuEB
 * Trello: https://trello.com/b/Db56O4bX/box-guarda-tudo-sf-news
