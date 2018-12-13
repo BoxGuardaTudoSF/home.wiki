@@ -31,7 +31,7 @@
 * Dropbox: https://www.dropbox.com/sh/oubpzt1tieygwpd/AADneEaQ1AKDKmbJMfTgJ9rCa?dl=0
 * Feedburner: http://feeds.feedburner.com/boxguardatudosf
 * Administradores: http://www.administradores.com.br/u/boxguardatudosf
-* About.me: https://about.me/boxguardatudosf
+* About.me: https://about.me/boxgtsf/
 * Change.org: https://www.change.org/p/todos-mais-divulga%C3%A7%C3%A3o-dos-self-storages
 * Colour Lovers: https://www.colourlovers.com/lover/boxguardatudosf
 * Disqus: https://disqus.com/by/boxguardatudosf/
